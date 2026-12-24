@@ -1,0 +1,42 @@
+# Vlaamse Ring
+
+An open-world driving game set in my home region in Flanders, Belgium. It runs in the browser, from a single HTML file, with no server behind it.
+
+**[Play it in your browser](https://snoeckmichiel-ctrl.github.io/vlaamse-ring/)** (20 MB download; a desktop computer with a dedicated graphics card is recommended)
+
+![Driving through the region](docs/game.jpg)
+
+The game and its voices are in Dutch.
+
+## What's in it
+
+- **A real map.** About 10 by 10 km around Huise, Kruishoutem and Oudenaarde at full scale, with around 35,000 buildings placed from Flemish open data.
+- **Driving and walking.** Get in and out of vehicles, switch between first and third person, damage your car, race, or share the screen with a second player.
+- **A story.** 24 missions with two endings and 1,349 spoken lines, all generated with open voice models.
+- **Traffic, pedestrians and police** that react to what you do.
+
+It is a crime story in the style of an open-world action game, with an illegal lab, theft and police chases. All characters and businesses are fictional.
+
+## How it was made
+
+I'm Michiel Snoeck, a student in electromechanics and automation. I made this in December 2026 to find out how far one person can get with Claude Code. I decided what the game should be, played it and sent back what was wrong; Claude wrote the code and the automated play tests.
+
+`index.html` is the complete built game, version 5. A next version is in progress.
+
+## Known limits
+
+- Loading takes about 25 seconds, and the game uses close to 1 GB of memory.
+- There are no touch controls, so it does not work on a phone.
+- Tested in Chrome and Edge on one Windows laptop. Firefox and Safari are untested.
+- Where no street photo was available, facades and gardens are invented.
+
+## Credits
+
+- Roads, water and land use: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL
+- Buildings, roof heights, roof colours, paving and trees: Digitaal Vlaanderen (GRB, DHMV II, orthophotos)
+- Facade styles and road surfaces: based on street photos by Panoramax contributors, CC BY-SA 4.0
+- Elevation: Mapzen, AWS Terrain Tiles
+- Voices: synthetic, made with Chatterbox (Resemble AI, MIT) from the CC0 Piper voices rdh, flemishguy and nathalie
+- 3D engine: [three.js](https://threejs.org) r170, MIT, © three.js authors
+
+The game code is © 2026 Michiel Snoeck, all rights reserved. The data above keeps its own licence.
