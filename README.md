@@ -2,11 +2,13 @@
 
 An open-world driving game set in my home region in Flanders, Belgium. It runs in the browser, from a single HTML file, with no server behind it.
 
-**[Play it in your browser](https://snoeckmichiel-ctrl.github.io/vlaamse-ring/)** (20 MB download; a desktop computer with a dedicated graphics card is recommended)
+**[Play it in your browser](https://snoeckmichiel-ctrl.github.io/vlaamse-ring/)** (version 6 preview, 70 MB; you need a desktop computer with a dedicated graphics card)
+
+Slower computer? [Version 5](https://snoeckmichiel-ctrl.github.io/vlaamse-ring/v5/) is a 20 MB download with simpler graphics.
 
 ![Version 6, in progress](docs/v6-rijden.jpg)
 
-*Version 6, in progress. The version you can play now is version 5, with simpler cars and scenery.*
+*From the development version of version 6.*
 
 The game and its voices are in Dutch.
 
@@ -19,14 +21,16 @@ The game and its voices are in Dutch.
 
 It is a crime story in the style of an open-world action game, with an illegal lab, theft and police chases. All characters and businesses are fictional.
 
-## Coming in version 6
+## In development
+
+These cars and interiors are being finished and may not be in the playable preview yet.
 
 | | |
 |---|---|
 | ![Classic car interior](docs/v6-stuur-oldtimer.jpg) | ![Family car interior](docs/v6-stuur-hatch.jpg) |
 | ![Classic car](docs/v6-oldtimer.jpg) | ![Sports car](docs/v6-super.jpg) |
 
-## Version 5, playable now
+## Version 5
 
 ![Version 5](docs/game.jpg)
 
@@ -34,13 +38,14 @@ It is a crime story in the style of an open-world action game, with an illegal l
 
 I'm Michiel Snoeck, a student in electromechanics and automation. I made this in December 2026 to find out how far one person can get with Claude Code. I decided what the game should be, played it and sent back what was wrong; Claude wrote the code and the automated play tests.
 
-`index.html` is the complete built game, version 5.
+`index.html` is the complete built game, version 6 preview. `v5/index.html` is the previous version.
 
 ## Known limits
 
-- Loading takes about 25 seconds, and the game uses close to 1 GB of memory.
+- Version 6 is a preview: it is still being worked on and has rough edges.
+- After the download, version 6 takes about 45 seconds to start on my laptop, and version 5 about 25 seconds.
 - There are no touch controls, so it does not work on a phone.
-- Tested in Chrome and Edge on one Windows laptop. Firefox and Safari are untested.
+- Tested on one Windows laptop, version 5 in Chrome and Edge, version 6 in Chrome. Firefox and Safari are untested.
 - Where no street photo was available, facades and gardens are invented.
 
 ## Credits
@@ -49,6 +54,7 @@ I'm Michiel Snoeck, a student in electromechanics and automation. I made this in
 - Buildings, roof heights, roof colours, paving and trees: Digitaal Vlaanderen (GRB, DHMV II, orthophotos)
 - Facade styles and road surfaces: based on street photos by Panoramax contributors, CC BY-SA 4.0
 - Elevation: Mapzen, AWS Terrain Tiles
+- Photo textures and plant scans in version 6: Poly Haven and ambientCG, CC0
 - Voices: synthetic, made with Chatterbox (Resemble AI, MIT) from the CC0 Piper voices rdh, flemishguy and nathalie
 - 3D engine: [three.js](https://threejs.org) r170, MIT, © three.js authors
 
