@@ -4,7 +4,9 @@ An open-world driving game set in my home region in Flanders, Belgium. It runs i
 
 **[Play it in your browser](https://snoeckmichiel-ctrl.github.io/vlaamse-ring/)** (20 MB download; a desktop computer with a dedicated graphics card is recommended)
 
-![Driving through the region](docs/game.jpg)
+![Version 6, in progress](docs/v6-rijden.jpg)
+
+*Version 6, in progress. The version you can play now is version 5, with simpler cars and scenery.*
 
 The game and its voices are in Dutch.
 
@@ -17,11 +19,22 @@ The game and its voices are in Dutch.
 
 It is a crime story in the style of an open-world action game, with an illegal lab, theft and police chases. All characters and businesses are fictional.
 
+## Coming in version 6
+
+| | |
+|---|---|
+| ![Classic car interior](docs/v6-stuur-oldtimer.jpg) | ![Family car interior](docs/v6-stuur-hatch.jpg) |
+| ![Classic car](docs/v6-oldtimer.jpg) | ![Sports car](docs/v6-super.jpg) |
+
+## Version 5, playable now
+
+![Version 5](docs/game.jpg)
+
 ## How it was made
 
 I'm Michiel Snoeck, a student in electromechanics and automation. I made this in December 2026 to find out how far one person can get with Claude Code. I decided what the game should be, played it and sent back what was wrong; Claude wrote the code and the automated play tests.
 
-`index.html` is the complete built game, version 5. A next version is in progress.
+`index.html` is the complete built game, version 5.
 
 ## Known limits
 
