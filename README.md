@@ -6,9 +6,11 @@ An open-world driving game set in my home region in Flanders, Belgium. It runs i
 
 Slower computer? [Version 5](https://snoeckmichiel-ctrl.github.io/vlaamse-ring/v5/) is a 20 MB download with simpler graphics.
 
-![Version 6, in progress](docs/v6-rijden.jpg)
+![Wide road with trees in the sun](docs/v6-weg.jpg)
 
-*From the development version of version 6.*
+![Square by the river Scheldt](docs/v6-plein.jpg)
+
+*Both from the development version of version 6.*
 
 The game and its voices are in Dutch.
 
