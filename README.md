@@ -4,6 +4,8 @@ An open-world driving game set in my home region in Flanders, Belgium. It runs i
 
 **[Play in English](https://snoeckmichiel-ctrl.github.io/vlaamse-ring/en/)** (Ring of Flanders) or **[in Dutch](https://snoeckmichiel-ctrl.github.io/vlaamse-ring/)** (Vlaamse Ring). Version 7, about 120 MB; you need a desktop computer with a dedicated graphics card.
 
+With friends? [Online test version](https://snoeckmichiel-ctrl.github.io/vlaamse-ring/samen/) (in Dutch): up to 20 players in teams of two. Open the "Samen" tab, start a game and share the code. Players connect directly to the one who starts the game, so they can see each other's IP address; a public PeerJS server and public STUN servers help them find each other.
+
 Slower computer? [Version 5](https://snoeckmichiel-ctrl.github.io/vlaamse-ring/v5/) is a 20 MB download with simpler graphics.
 
 ![The church of Huise with its graveyard](docs/v7-kerk.jpg)

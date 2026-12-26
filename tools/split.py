@@ -1,12 +1,14 @@
 """Turns the single-file build into index.html plus data/*.bin, because GitHub rejects files over 100 MB.
 Usage: python tools/split.py <build.html>       the Dutch version, index.html
-       python tools/split.py <build.html> en    the English version, en/index.html; both share data/
+       python tools/split.py <build.html> en    the English version, en/index.html; all share data/
+       python tools/split.py <build.html> samen the Dutch online multiplayer test, samen/index.html
 The build is windows-1252 text that holds raw bytes ("=" escapes the next byte, stored + 64), so it is handled as latin-1.
 GitHub Pages always serves HTML as UTF-8, so index.html is written as UTF-8 with the same characters.
 Files are named by content hash, so a new version only re-downloads what changed."""
 import hashlib, pathlib, re, sys
 root = pathlib.Path(__file__).resolve().parent.parent
-en = sys.argv[2:] == ['en']; page = root / 'en' / 'index.html' if en else root / 'index.html'; up = '../' if en else ''
+sub = sys.argv[2] if len(sys.argv) > 2 else ''; assert sub in ('', 'en', 'samen'), sub
+en = sub == 'en'; page = root / sub / 'index.html'; up = '../' if sub else ''
 s = pathlib.Path(sys.argv[1]).read_bytes().decode('latin-1')
 d = root / 'data'; d.mkdir(exist_ok=True); keep = set(); total = 0
 def raw(t): return re.sub(rb'=(.)', lambda m: bytes([(m[1][0] - 64) & 255]), t.encode('latin-1'), flags=re.S)
@@ -32,7 +34,7 @@ def ch(c):  # windows-1252 the way browsers read it: the 5 undefined bytes stay 
     except UnicodeDecodeError: return chr(c)
 s = s.translate({c: ch(c) for c in range(128, 160)})
 page.parent.mkdir(exist_ok=True); page.write_bytes(s.encode('utf-8'))
-for q in (root / 'index.html', root / 'en' / 'index.html'):  # keep what the other version still uses
+for q in (root / 'index.html', root / 'en' / 'index.html', root / 'samen' / 'index.html'):  # keep what the other versions still use
     if q.exists(): keep |= set(re.findall(r'data-u="(?:\.\./)?data/([0-9a-f]+\.bin)"', q.read_text('utf-8')))
 for f in d.glob('*.bin'):
     if f.name not in keep: f.unlink()
