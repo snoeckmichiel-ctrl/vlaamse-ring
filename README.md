@@ -2,7 +2,7 @@
 
 An open-world driving game set in my home region in Flanders, Belgium. It runs in the browser, with no server behind it.
 
-**[Play it in your browser](https://snoeckmichiel-ctrl.github.io/vlaamse-ring/)** (version 7, 120 MB; you need a desktop computer with a dedicated graphics card)
+**[Play in English](https://snoeckmichiel-ctrl.github.io/vlaamse-ring/en/)** (Ring of Flanders) or **[in Dutch](https://snoeckmichiel-ctrl.github.io/vlaamse-ring/)** (Vlaamse Ring). Version 7, about 120 MB; you need a desktop computer with a dedicated graphics card.
 
 Slower computer? [Version 5](https://snoeckmichiel-ctrl.github.io/vlaamse-ring/v5/) is a 20 MB download with simpler graphics.
 
@@ -12,7 +12,7 @@ Slower computer? [Version 5](https://snoeckmichiel-ctrl.github.io/vlaamse-ring/v
 
 ![Huise at night in the intro](docs/v7-nacht.jpg)
 
-The game and its voices are in Dutch. An English version is in the works; this is a screenshot from it, with Claude as a character on an old PC:
+The English version has its own voices, signs and screens, and keeps its own saved game. Here is Claude as a character on an old PC in it:
 
 ![An old PC in a barn, with a live camera image and a chat with Claude](docs/v7-pc.jpg)
 
@@ -20,7 +20,7 @@ The game and its voices are in Dutch. An English version is in the works; this i
 
 - **A real map.** About 10 by 10 km around Huise, Kruishoutem and Oudenaarde at full scale, with around 35,000 buildings placed from Flemish open data.
 - **Driving and walking.** Get in and out of vehicles, switch between first and third person, damage your car, race, or share the screen with a second player.
-- **A story.** 42 missions and over 1,700 spoken lines, all generated with open voice models.
+- **A story.** 42 missions and over 1,700 spoken lines, in Dutch and in English, all generated with open voice models.
 - **Traffic, pedestrians and police** that react to what you do.
 
 It is a crime story in the style of an open-world action game, with an illegal lab, theft and police chases. All characters, crimes and events are fictional. Names of real shops and cafés come from OpenStreetMap and only show where a business is; places where a crime happens in the story have made-up names.
@@ -42,12 +42,13 @@ Images from the development of version 6.
 
 I'm Michiel Snoeck, a student in electromechanics and automation. I made this in December 2026 to find out how far one person can get with Claude Code. I decided what the game should be, played it and sent back what was wrong; Claude wrote the code and the automated play tests.
 
-`index.html` and `data/` are the built game, version 7. The game is built as one HTML file; `tools/split.py` moves its large data blocks to `data/`, because GitHub does not accept files over 100 MB. `v5/index.html` is version 5, still in one file.
+`index.html` (Dutch), `en/index.html` (English) and `data/` are the built game, version 7. Each version is built as one HTML file; `tools/split.py` moves the large data blocks to `data/`, which both share, because GitHub does not accept files over 100 MB. `v5/index.html` is version 5, still in one file.
 
 ## Known limits
 
 - It is still being worked on and has rough edges.
 - After the download, version 7 takes a minute to a minute and a half to start on my laptop, and version 5 about 25 seconds.
+- The English voices were checked by speech recognition, not by a native speaker.
 - There are no touch controls, so it does not work on a phone.
 - Tested on one Windows laptop, version 5 in Chrome and Edge, version 7 in Chrome. Firefox and Safari are untested.
 - Where no street photo was available, facades and gardens are invented.
