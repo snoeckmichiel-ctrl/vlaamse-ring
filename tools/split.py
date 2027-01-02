@@ -5,7 +5,7 @@ Usage: python tools/split.py <build.html>       the Dutch version, index.html
 The build is windows-1252 text that holds raw bytes ("=" escapes the next byte, stored + 64), so it is handled as latin-1.
 GitHub Pages always serves HTML as UTF-8, so index.html is written as UTF-8 with the same characters.
 Files are named by content hash, so a new version only re-downloads what changed."""
-import hashlib, pathlib, re, sys
+import hashlib, pathlib, re, shutil, sys
 root = pathlib.Path(__file__).resolve().parent.parent
 sub = sys.argv[2] if len(sys.argv) > 2 else ''; assert sub in ('', 'en', 'samen'), sub
 en = sub == 'en'; page = root / sub / 'index.html'; up = '../' if sub else ''
@@ -33,7 +33,10 @@ def ch(c):  # windows-1252 the way browsers read it: the 5 undefined bytes stay 
     try: return bytes([c]).decode('cp1252')
     except UnicodeDecodeError: return chr(c)
 s = s.translate({c: ch(c) for c in range(128, 160)})
+s = s.replace('foto\u00e2\u20ac\u2122s', "foto's")  # a wrongly encoded apostrophe in the 9.2 credits
 page.parent.mkdir(exist_ok=True); page.write_bytes(s.encode('utf-8'))
+tiles = pathlib.Path(sys.argv[1]).resolve().parent / 'tegels'  # from version 9.2 on, map tiles sit next to the build
+if tiles.is_dir(): shutil.rmtree(page.parent / 'tegels', ignore_errors=True); shutil.copytree(tiles, page.parent / 'tegels')
 for q in (root / 'index.html', root / 'en' / 'index.html', root / 'samen' / 'index.html'):  # keep what the other versions still use
     if q.exists(): keep |= set(re.findall(r'data-u="(?:\.\./)?data/([0-9a-f]+\.bin)"', q.read_text('utf-8')))
 for f in d.glob('*.bin'):
