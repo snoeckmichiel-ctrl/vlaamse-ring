@@ -1,4 +1,4 @@
-# Sources of the facades and monuments in version 9.2
+# Sources of the facades and monuments in version 9.3
 
 These photos were used to read off sizes, colours and layout. No part of a photo is in the game. The drawings in the game are adaptations made for it. Other data sources are in the [README](README.md#credits).
 
